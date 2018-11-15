@@ -1,3 +1,5 @@
+<p align="center"><img src="https://github.com/thomasdenecker/Club-Bioinfo/blob/master/docs/assets/img/git2.png" alt="Gitlogo" height="150px"></p>
+
 ## Installation 
 
 La page git ([ici](https://git-scm.com/downloads)) regroupe les différents modes d'installation. Pour Mac OSX et Windows, des utilitaires sont disponibles. Pour linux, il faudra faire installation en ligne de commande. 
@@ -184,8 +186,13 @@ Date:   Tue Nov 13 14:49:29 2018 +0100
 ```
 
 ## Les branches
-Au cours du développement, nous pouvons avoir besoin de faire des tests sans affecter le code principal. Il est possible grâce à git de faire une "copie" du projet initial (master) dans une branche. Tous les modifications dans la branche n'affecteront pas le code principal. Actuellement, nous sommes dans la branche principale (master). L'étoile indique la branche où nous sommes.
+Au cours du développement, nous pouvons avoir besoin de faire des tests sans affecter le code principal. Il est possible grâce à git de faire une "copie" du projet initial (master) dans une branche. Tous les modifications dans la branche n'affecteront pas le code principal. 
 
+Github résume en une figure le flow à suivre lors du développement ([ici](https://guides.github.com/pdfs/githubflow-online.pdf)).
+
+![Github flow](https://github.com/thomasdenecker/Club-Bioinfo/blob/master/docs/assets/img/githubflow.PNG)
+
+Actuellement, nous sommes dans la branche principale (master). L'étoile indique la branche où nous sommes.
 ```
 $ git branch
 * master
