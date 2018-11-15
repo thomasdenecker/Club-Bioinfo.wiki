@@ -318,3 +318,9 @@ Modification dans la branche.
 ```
 ## Distribution du projet 
 Le projet est actuellement sur notre dépôt local et uniquement sur notre dépôt local. L'étape suivante consiste à mettre le projet sur un espace partagé : un dépôt distant. Le prochain chapitre portera sur Github, le dépôt distant le plus utilisé actuellement. 
+
+## Ressources 
+
+De nombreuses ressources sont disponibles en ligne. En voici une liste non exhaustive : 
+- La git cheat sheet de Github : [le pdf](https://github.com/thomasdenecker/Club-Bioinfo/blob/master/docs/assets/pdf/git-cheat-sheet-education.pdf)
+- Le site de Pierre Poulain : [ici](http://cupnet.net/git-github/)
