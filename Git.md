@@ -2,11 +2,11 @@
 
 ## Installation 
 
-La page git ([ici](https://git-scm.com/downloads)) regroupe les différents modes d'installation. Pour Mac OSX et Windows, des utilitaires sont disponibles. Pour linux, il faudra faire installation en ligne de commande. 
+La page git ([ici](https://git-scm.com/downloads)) regroupe les différents modes d'installation. Pour Mac OSX et Windows, des utilitaires sont disponibles. Pour linux, si git n'est pas déjà installé, l'installation se fait en ligne de commande. 
 
 ## Utiliser git 
 
-Pour **linux** et **Mac OSX**, il suffit d'ouvrir un terminal. Pour vérifier que git est correctement installé, vous pouvez essayer le commande suivante : `git --version`
+Pour **linux** et **Mac OSX**, il suffit d'ouvrir un terminal. Pour vérifier que git est correctement installé, vous pouvez essayer la commande suivante : `git --version`
 
 Sur **Windows**, il suffit d'ouvrir l'application git bash (rechercher Git bash avec cortana). Un bash avec les commandes de base de Linux sont disponibles. 
 
@@ -52,7 +52,7 @@ Nous allons créer un fichier test.txt comme exemple. Pour remplir ce fichier, n
 nano test.txt
 ```
 
-Une fois les modifications apportés, nous pouvons afficher le contenu de test.txt :
+Une fois les modifications apportées, nous pouvons afficher le contenu de test.txt :
 ```
 $ cat test.txt
 Mon premier fichier sur Git
@@ -82,7 +82,7 @@ Les changements que nous venons de réaliser nous conviennent. Nous souhaitons �
 git add test.txt 
 ```
 
-Nous pouvons voir que le status a changé :  
+Nous pouvons voir que le statut a changé :  
 
 ```
 $ git status
@@ -96,7 +96,7 @@ Changes to be committed:
         new file:   test.txt
 ```
 
-## Enregistré le snapshot 
+## Enregistrer le snapshot 
 
 Nous allons maintenant enregistrer ce snapshot et lui ajouter une légende :   
 ```
@@ -106,7 +106,7 @@ $ git commit -m "My first commit"
 create mode 100644 test.txt
 ```
 
-Encore une fois, le status a changé : 
+Encore une fois, le statut a changé : 
 ```
 $ git status
 On branch master
@@ -123,7 +123,7 @@ Mon premier test sur Git
 Modification du texte.
 ```
 
-Si nous regardons le status, nous obtenons : 
+Si nous regardons le statut, nous obtenons : 
 ```
 $ git status
 On branch master
@@ -300,7 +300,7 @@ $ git branch -d modification
 Deleted branch modification (was c334c8b).
 ```
 ### Vérification des changements dans la branche 
-Nous pouvons commencer par vérifier le status de la branche.
+Nous pouvons commencer par vérifier le statut de la branche.
 
 ```
 $ git status
