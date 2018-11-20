@@ -10,12 +10,12 @@ Une fois votre compte créé, vous pouvez créer votre premier Repo Github.
 
 ## Création d'un Repo
 
-Pour créer un nouveau répo, il suffit aller [ici](https://github.com/new) ou de cliquer sur le bouton : New repository
+Pour créer un nouveau répo, il suffit aller [ici](https://github.com/new) ou de cliquer sur le bouton : New repository.
 La page suivante est alors affichée : 
 
 <p align="center"><img src="https://github.com/thomasdenecker/Club-Bioinfo/blob/master/docs/assets/img/createRepository.PNG" alt="Création d'un repo"></p>
 
-Le repository sont payant sur Github. Les étudiants et les académiques ont des comptes illimités sur demande ([la démarche est ici](https://help.github.com/articles/applying-for-an-academic-research-discount/))
+Les repos sont payants sur Github. Les étudiants et les académiques ont des comptes illimités sur demande ([la démarche est ici](https://help.github.com/articles/applying-for-an-academic-research-discount/))
 
 Une fois le répo créé, la page suivante est affichée : 
 
@@ -86,7 +86,7 @@ L'intérêt de Github est de pouvoir collaborer sur un projet. Vous pouvez ajout
 
 ## Récupérer des changements
 
-Si vous avez effectué des modifications d'un fichier sur Github (ou sur une autre machine) ou encore un collaborateur a modifié le projet, la commande suivante vous permet de récupérer la dernière version d'une branche. Dans l'exemple suivant, nous avons modifié le Readme sur Github dans la branche master : 
+Si vous avez effectué des modifications d'un fichier sur Github directement (ou sur un ordinateur en local) ou encore un collaborateur a modifié le projet, la commande suivante vous permet de récupérer la dernière version d'une branche. Dans l'exemple suivant, nous avons modifié le Readme sur Github dans la branche master : 
 
 ```
 $ git pull origin master
@@ -147,7 +147,7 @@ Resolving deltas: 100% (199/199), done.
 Checking out files: 100% (210/210), done.
 ```
 
-Il ne reste plus qu'à l'utiliser et de proposer des modifications!
+Il ne reste plus qu'à l'utiliser et à proposer des modifications!
 
 ## Ressources
-La documentation de Github est très bien faites. Si vous êtes perdu, je vous conseille de regarder les ressources proposées dans la page Git du wiki. 
+La documentation de Github est très bien faite. Si vous êtes perdu, je vous conseille de regarder les ressources proposées dans la page Git du wiki. 
